@@ -1,0 +1,16 @@
+{
+  "name": "humiliation-question-vector",
+  "version": "1.0.0",
+  "description": "1080x1920 30fps 2.5D Layered Vector Motion Graphics Explainer — When Someone Humiliates You in Public, Ask One Question",
+  "type": "module",
+  "scripts": {
+    "voiceover": "python scripts/generate_voiceover.py",
+    "captions": "python scripts/extract_captions.py",
+    "sfx": "python scripts/generate_sfx.py",
+    "preview": "node render.js --preview",
+    "render": "node render.js"
+  },
+  "dependencies": {
+    "playwright": "^1.49.1"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "duration": 49.1829,
+  "anchors": {
+    "ask": 4.24,
+    "second": 5.96,
+    "not_true": 7.4,
+    "game": 8.5,
+    "judge": 10.24,
+    "angry": 14.28,
+    "joke": 16.24,
+    "laugh": 17.4,
+    "allowed": 19.96,
+    "neither": 21.06,
+    "wait": 23.22,
+    "what": 29.02,
+    "options": 32.94,
+    "admit": 34.3,
+    "claim": 36.64,
+    "insulted": 41.0,
+    "argued": 42.44,
+    "dignified": 46.24
+  },
+  "cues": [
+    {
+      "file": "whoosh_in.wav",
+      "time": 0.1
+    },
+    {
+      "file": "pop_ui.wav",
+      "time": 4.390000000000001
+    },
+    {
+      "file": "whip_pan.wav",
+      "time": 5.86
+    },
+    {
+      "file": "pop_ui.wav",
+      "time": 7.25
+    },
+    {
+      "file": "whoosh_in.wav",
+      "time": 8.5
+    },
+    {
+      "file": "whip_pan.wav",
+      "time": 9.89
+    },
+    {
+      "file": "gavel_strike.wav",
+      "time": 10.290000000000001
+    },
+    {
+      "file": "whip_pan.wav",
+      "time": 14.18
+    },
+    {
+      "file": "glass_crack.wav",
+      "time": 16.139999999999997
+    },
+    {
+      "file": "whip_pan.wav",
+      "time": 17.299999999999997
+    },
+    {
+      "file": "stamp_thud.wav",
+      "time": 19.880000000000003
+    },
+    {
+      "file": "spotlight_click.wav",
+      "time": 21.06
+    },
+    {
+      "file": "clock_tick_two.wav",
+      "time": 23.57
+    },
+    {
+      "file": "calm_chime.wav",
+      "time": 29.02
+    },
+    {
+      "file": "spotlight_click.wav",
+      "time": 32.94
+    },
+    {
+      "file": "pop_ui.wav",
+      "time": 34.3
+    },
+    {
+      "file": "pop_ui.wav",
+      "time": 36.64
+    },
+    {
+      "file": "pop_ui.wav",
+      "time": 41.0
+    },
+    {
+      "file": "pop_ui.wav",
+      "time": 42.44
+    },
+    {
+      "file": "calm_chime.wav",
+      "time": 46.24
+    }
+  ]
+}
